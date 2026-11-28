@@ -1586,7 +1586,7 @@ A manifest is a **commitment** to one boundary crossing:
 2. First real workflow with committed manifests: Cairn drafting in
    cmdrvl-cli (prompt from thread DataBook fields, policy forbids private
    counterpart bodies) and the BDC SOI mutator chain (the original reference
-   app; fix the stale path in cmdrvl-soi docs).
+   app; fix the stale path in [private-repo] docs).
 3. `LOCAL_READS_CLEAN`: manifest embeds the veil session attestation so the
    claim covers prompt assembly, not only the request.
 4. `seal` via lock/pack, catalog registration, witness rotation with root

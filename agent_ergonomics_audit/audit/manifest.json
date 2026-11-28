@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "tool_name": "airlock",
-  "tool_repo": "/Users/zac/Source/cmdrvl/airlock",
-  "audit_workspace": "/Users/zac/Source/cmdrvl/airlock/agent_ergonomics_audit",
+  "tool_repo": "[workspace]/airlock",
+  "audit_workspace": "[workspace]/airlock/agent_ergonomics_audit",
   "rubric_version": "<git SHA of references/rubric/SCORING-RUBRIC.md when scoring ran>",
   "passes": [
     {

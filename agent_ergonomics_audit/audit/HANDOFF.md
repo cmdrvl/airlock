@@ -18,7 +18,7 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
 for test in agent_ergonomics_audit/audit/regression_tests/*.test.sh; do bash "$test"; done
-bash /Users/zac/.codex/skills/agent-ergonomics-and-intuitiveness-maximization-for-cli-tools/scripts/validate_pass.sh agent_ergonomics_audit
+bash [home]/.codex/skills/agent-ergonomics-and-intuitiveness-maximization-for-cli-tools/scripts/validate_pass.sh agent_ergonomics_audit
 ```
 
 Known caveat:

@@ -14,6 +14,8 @@
 
 </div>
 
+> **Try the interactive browser simulator:** Step through `airlock`'s local CLI rules offline at **[cmdrvl.com/tools/airlock/](https://cmdrvl.com/tools/airlock/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
+
 ---
 
 You can tell people "the model never saw the document."
@@ -1121,6 +1123,19 @@ If README and plan disagree, the plan wins.
 MIT
 
 For the full toolchain guide, see the [Agent Operator Guide](https://github.com/cmdrvl/.github/blob/main/profile/AGENT_PROMPT.md). Run `airlock --describe` for this tool's machine-readable contract.
+
+---
+
+## Part of the CMD+RVL Open-Source Suite
+
+- **Interactive browser simulator: [cmdrvl.com/tools/airlock/](https://cmdrvl.com/tools/airlock/)**
+- **`veil`** ([simulator](https://cmdrvl.com/tools/veil/) · [GitHub](https://github.com/cmdrvl/veil)) — block direct agent reads of sensitive local files via Claude Code hooks
+- **`lock`** ([demo](https://cmdrvl.com/tools/lock/) · [GitHub](https://github.com/cmdrvl/lock)) — pin artifact hashes, fingerprints, and tool versions into a self-hashed lockfile
+- **`pack`** ([demo](https://cmdrvl.com/tools/pack/) · [GitHub](https://github.com/cmdrvl/pack)) — seal locks, reports, and profiles into an offline-verifiable evidence pack
+- **`shape`** ([demo](https://cmdrvl.com/tools/shape/) · [GitHub](https://github.com/cmdrvl/shape)) — check schema, key, granularity, and type comparability before diffing
+- **`rvl`** ([demo](https://cmdrvl.com/tools/rvl/) · [GitHub](https://github.com/cmdrvl/rvl)) — rank the smallest set of numeric cells explaining >=95% of change
+
+Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
 
 ---
 

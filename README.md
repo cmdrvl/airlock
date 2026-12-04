@@ -14,7 +14,7 @@
 
 </div>
 
-> **Try the interactive browser simulator:** Step through `airlock`'s local CLI rules offline at **[cmdrvl.com/tools/airlock/](https://cmdrvl.com/tools/airlock/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
+> **Try the interactive browser simulator:** Step through `airlock`'s local CLI rules offline at **[cmdrvl.com/tools/airlock/](https://cmdrvl.com/tools/airlock/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 17 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
 
 ---
 
@@ -1135,8 +1135,10 @@ For the full toolchain guide, see the [Agent Operator Guide](https://github.com/
 - **`shape`** ([demo](https://cmdrvl.com/tools/shape/) · [GitHub](https://github.com/cmdrvl/shape)) — check schema, key, granularity, and type comparability before diffing
 - **`rvl`** ([demo](https://cmdrvl.com/tools/rvl/) · [GitHub](https://github.com/cmdrvl/rvl)) — rank the smallest set of numeric cells explaining >=95% of change
 
-Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
+**Pairing with hosted data & MCPs:** `airlock` attests what crossed a model boundary locally. When combining local client artifacts with external public datasets, pair it with [**Evidence MCP**](https://cmdrvl.com/tools/evidence/) (keyed upstream lineage) and the [**CMD+RVL MCP catalog**](https://cmdrvl.com/mcp-servers/). See a live `airlock.v0.3` manifest in [AI Needs More Structure](https://cmdrvl.com/blog/ai-needs-more-structure/) and architecture tradeoffs in [Open AI Stack vs. Hosted Workspaces](https://cmdrvl.com/compare/).
+
+Browse all 17 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
 
 ---
 
-*`airlock` is part of the open-source toolchain from the [CMD+RVL](https://cmdrvl.com) lineage and AI enablement practice. MIT-licensed. Contributions welcome from any practice or stack.*
+*`airlock` is part of the open-source toolchain from [CMD+RVL](https://cmdrvl.com) ([CLI demos](https://cmdrvl.com/tools/) · [MCP servers](https://cmdrvl.com/mcp-servers/) · [workshops & engagements](https://cmdrvl.com/packages/)). MIT-licensed. Contributions welcome from any practice or stack.*
